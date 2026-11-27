@@ -1,0 +1,13 @@
+{
+  "validProfile": {
+    "firstName": "ruch",
+    "lastName": "test",
+    "phone": "1234597982",
+    "address": "",
+    "city": "",
+    "postalCode": ""
+  },
+  "invalidPhone": "abc123",
+  "invalidPostalCode": "postal123",
+  "country": "Aland - AX"
+}
